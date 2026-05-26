@@ -1,0 +1,6 @@
+{
+  "name": "Copa da Nova Era LP",
+  "description": "Landing page para apresentar estratégias de vendas e serviços para lojas de veículos durante a Copa do Mundo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
